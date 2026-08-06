@@ -72,6 +72,15 @@ export const gridItems = [
 export const projects = [
   {
     id: 1,
+    title: "GhostVoice Sanctuary",
+    des: "Neutral ground for couples communication powered by evidence-based relationship psychology, Gottman Sound Relationship House, and Sue Johnson EFT Attachment Theory.",
+    img: "/ghostvoice.png",
+    iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/fm.svg"],
+    link: "https://ghost-talker-delta.vercel.app/",
+    tags: ["AI & Psychology", "Couples Mediation", "Next.js App Router", "EFT & Gottman Framework"],
+  },
+  {
+    id: 2,
     title: "Trader OS",
     des: "A high-performance crypto tax tracking and filing SaaS platform.",
     img: "/image copy.png",
@@ -80,7 +89,7 @@ export const projects = [
     tags: ["Next.js App Router", "Financial Data Visualization", "Complex State Management"],
   },
   {
-    id: 2,
+    id: 3,
     title: "DSA Quiz App",
     des: "An interactive and engaging Data Structures and Algorithms quiz application.",
     img: "/image.png",
@@ -89,7 +98,7 @@ export const projects = [
     tags: ["React Performance", "Dynamic Routing", "Algorithmic Logic"],
   },
   {
-    id: 3,
+    id: 4,
     title: "MKBHD Improved",
     des: "I wanted to build this website for getting the attention of MKBHD to get his attention in order of making this website for him. But sadly I wasn't able to pursuade him although I sure hope I am able to impress you.",
     img: "/image copy 2.png",
@@ -98,7 +107,7 @@ export const projects = [
     tags: ["Frontend Architecture", "Advanced UI Constraints", "CSS Grid/Flexbox"],
   },
   {
-    id: 4,
+    id: 5,
     title: "Animated Apple Iphone 3D Website",
     des: "Recreated the Apple iPhone 15 Pro website, combining GSAP animations and Three.js 3D effects.",
     img: "/p4.svg",
