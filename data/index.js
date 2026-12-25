@@ -72,6 +72,15 @@ export const gridItems = [
 export const projects = [
   {
     id: 1,
+    title: "Remember-Code",
+    des: "A local-first procedural memory engine, CLI coding assistant, and MCP server written in Rust. Stores reusable code patterns and indexed GitHub chunks in a local sqlite-vec database with local ONNX embeddings—recalling patterns in ~7 ms and cutting billed LLM tokens by 94.5%.",
+    img: "/remember-code.jpg",
+    iconLists: ["/git.svg"],
+    link: "https://github.com/Purujeet-git/Remember-Code",
+    tags: ["Rust", "MCP Server", "sqlite-vec", "Local-First RAG", "94.5% Token Savings"],
+  },
+  {
+    id: 2,
     title: "GhostVoice Sanctuary",
     des: "Neutral ground for couples communication powered by evidence-based relationship psychology, Gottman Sound Relationship House, and Sue Johnson EFT Attachment Theory.",
     img: "/ghostvoice.png",
@@ -80,7 +89,7 @@ export const projects = [
     tags: ["AI & Psychology", "Couples Mediation", "Next.js App Router", "EFT & Gottman Framework"],
   },
   {
-    id: 2,
+    id: 3,
     title: "Trader OS",
     des: "A high-performance crypto tax tracking and filing SaaS platform.",
     img: "/image copy.png",
@@ -89,7 +98,7 @@ export const projects = [
     tags: ["Next.js App Router", "Financial Data Visualization", "Complex State Management"],
   },
   {
-    id: 3,
+    id: 4,
     title: "DSA Quiz App",
     des: "An interactive and engaging Data Structures and Algorithms quiz application.",
     img: "/image.png",
@@ -98,7 +107,7 @@ export const projects = [
     tags: ["React Performance", "Dynamic Routing", "Algorithmic Logic"],
   },
   {
-    id: 4,
+    id: 5,
     title: "MKBHD Improved",
     des: "I wanted to build this website for getting the attention of MKBHD to get his attention in order of making this website for him. But sadly I wasn't able to pursuade him although I sure hope I am able to impress you.",
     img: "/image copy 2.png",
@@ -107,7 +116,7 @@ export const projects = [
     tags: ["Frontend Architecture", "Advanced UI Constraints", "CSS Grid/Flexbox"],
   },
   {
-    id: 5,
+    id: 6,
     title: "Animated Apple Iphone 3D Website",
     des: "Recreated the Apple iPhone 15 Pro website, combining GSAP animations and Three.js 3D effects.",
     img: "/p4.svg",

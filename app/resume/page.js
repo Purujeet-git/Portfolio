@@ -37,22 +37,33 @@ export default function ResumePage() {
           <div className="flex flex-col">
             <h1 className="text-4xl md:text-5xl font-black mb-2">Purujeet Kumar</h1>
             <p className="text-sm md:text-base opacity-80 mb-2">
-              purujeetkr2005@gmail.com | +91 7004759761
+              Phagwara, Punjab | +91 7004759761 | purujeetkr2005@gmail.com
             </p>
             <div className="flex flex-wrap gap-4 text-sm font-medium">
-              <a href="https://www.linkedin.com/in/purujeet-kumar" target="_blank" rel="noreferrer" className="hover:underline">LinkedIn</a>
+              <a href="https://www.linkedin.com/in/purujeet-kumar" target="_blank" rel="noreferrer" className="hover:underline">linkedin.com/in/purujeet-kumar</a>
               <span>|</span>
-              <a href="https://github.com/Purujeet-git" target="_blank" rel="noreferrer" className="hover:underline">GitHub</a>
+              <a href="https://github.com/Purujeet-git" target="_blank" rel="noreferrer" className="hover:underline">github.com/Purujeet-git</a>
             </div>
+          </div>
+
+          {/* Summary */}
+          <div className="flex flex-col gap-2">
+            <h2 className="text-2xl font-black uppercase tracking-tight border-b-2 border-black pb-1">Summary</h2>
+            <p className="mt-2 text-sm md:text-base leading-relaxed">
+              Computer Science undergraduate and full-stack developer who builds AI-powered applications and developer tools with TypeScript, Python and Rust. Has published an open-source package and built projects spanning retrieval-augmented generation (RAG), agent workflows, insurance, finance and mental wellness.
+            </p>
           </div>
 
           {/* Skills */}
           <div className="flex flex-col gap-2">
             <h2 className="text-2xl font-black uppercase tracking-tight border-b-2 border-black pb-1">Skills</h2>
             <ul className="flex flex-col gap-2 mt-2 text-sm md:text-base">
-              <li><strong>Languages:</strong> JavaScript, Java, TypeScript, Python, HTML</li>
-              <li><strong>Tools/Platforms:</strong> MongoDB, Git, GitHub, PostgreSQL, NextAuth, Vercel, Vector DB, Supabase, NextJS</li>
-              <li><strong>Soft Skills:</strong> Problem-Solving, Team Player, Adaptability</li>
+              <li><strong>Languages:</strong> TypeScript, JavaScript, Python, Rust, Java, SQL, HTML</li>
+              <li><strong>Frameworks:</strong> Next.js, React, FastAPI, LangChain, LangGraph, Vercel AI SDK</li>
+              <li><strong>AI:</strong> Retrieval-Augmented Generation (RAG), LLM integration, vector embeddings, Model Context Protocol (MCP)</li>
+              <li><strong>Databases:</strong> PostgreSQL, MongoDB, Supabase, Pinecone, sqlite-vec</li>
+              <li><strong>Tools:</strong> Git, GitHub, Vercel, NextAuth</li>
+              <li><strong>Strengths:</strong> Problem-solving, communication, teamwork, adaptability</li>
             </ul>
           </div>
 
@@ -62,37 +73,60 @@ export default function ResumePage() {
 
             <div className="flex flex-col gap-1 mt-2">
               <div className="flex flex-wrap justify-between items-end gap-2">
-                <h3 className="font-bold text-lg leading-tight">Ghost Voice <span className="font-normal text-sm opacity-80 block md:inline md:ml-2">| TypeScript, Vector DB, RAG</span></h3>
-                <span className="text-sm font-medium whitespace-nowrap">July '26</span>
+                <h3 className="font-bold text-lg leading-tight">Remember-Code <span className="font-normal text-sm opacity-80 block md:inline md:ml-2">| Local-first memory engine for AI coding agents | Rust, MCP, sqlite-vec</span></h3>
+              </div>
+              <div className="flex flex-wrap gap-3 text-xs md:text-sm opacity-80">
+                <a href="https://github.com/Purujeet-git/Remember-Code" target="_blank" rel="noreferrer" className="hover:underline">github.com/Purujeet-git/Remember-Code</a>
+                <span>|</span>
+                <a href="https://www.npmjs.com/package/remember-code" target="_blank" rel="noreferrer" className="hover:underline">npmjs.com/package/remember-code</a>
               </div>
               <ul className="list-disc ml-5 mt-2 text-sm md:text-base flex flex-col gap-1">
-                <li>Developed an AI-powered relationship and therapy platform that de-escalates conflicts, guides users through relationship challenges, provides personalized individual support, and continuously improves through user interactions and contextual learning.</li>
-                <li>Provided a way for couples to resolve their arguments and tries to calm the users about their argument along with providing a solution to their problems.</li>
-                <li>Prevented AI Hallucinations and using RAG and made the platform faster using Vector Embedding. The website uses TypeScript along with Vercel AI-SDK to gain best answers.</li>
+                <li>Built and published a Rust command-line tool and MCP server that stores reusable code patterns in a local vector database for AI coding assistants.</li>
+                <li>Cut billed LLM tokens by 94.5% in a 4-task benchmark on the project’s own codebase using pre-built (warm) memory.</li>
+                <li>Distributed prebuilt binaries for Windows, macOS and Linux through npm and GitHub Releases.</li>
               </ul>
             </div>
 
             <div className="flex flex-col gap-1 mt-2">
               <div className="flex flex-wrap justify-between items-end gap-2">
-                <h3 className="font-bold text-lg leading-tight">Trader OS <span className="font-normal text-sm opacity-80 block md:inline md:ml-2">| JavaScript, HTML, Tailwind, GSAP, MongoDB</span></h3>
-                <span className="text-sm font-medium whitespace-nowrap">Mar '26</span>
+                <h3 className="font-bold text-lg leading-tight">AI Insurance Survey Platform <span className="font-normal text-sm opacity-80 block md:inline md:ml-2">| Python, FastAPI, LangGraph, PostgreSQL, Gemini</span></h3>
+              </div>
+              <div className="flex flex-wrap gap-3 text-xs md:text-sm opacity-80">
+                <a href="https://github.com/Purujeet-git/survey-ai-backend" target="_blank" rel="noreferrer" className="hover:underline">github.com/Purujeet-git/survey-ai-backend</a>
               </div>
               <ul className="list-disc ml-5 mt-2 text-sm md:text-base flex flex-col gap-1">
-                <li>Simplified the tax filing system for crypto traders and provides pdf of their investment and return.</li>
-                <li>Normalized the data that is coming from different websites for crypto trading with support of over 5 trading platforms. It produces the tax file with different solutions for different countries with their different rules based on the country of user.</li>
-                <li>Helps customers as well as CA firms utilize their time and energy efficiently by returning a format which they just need to make changes in file.</li>
+                <li>Developed a backend that manages insurance surveys and claims, with document handling and report generation.</li>
+                <li>Designed a LangGraph workflow covering data extraction, photo analysis, evidence validation and conflict detection.</li>
               </ul>
             </div>
 
             <div className="flex flex-col gap-1 mt-2">
               <div className="flex flex-wrap justify-between items-end gap-2">
-                <h3 className="font-bold text-lg leading-tight">DSA Quiz <span className="font-normal text-sm opacity-80 block md:inline md:ml-2">| JavaScript, HTML, Tailwind, GSAP, MongoDB</span></h3>
-                <span className="text-sm font-medium whitespace-nowrap">Jan '26</span>
+                <h3 className="font-bold text-lg leading-tight">Trader OS <span className="font-normal text-sm opacity-80 block md:inline md:ml-2">| Crypto tax calculation platform | Next.js, JavaScript</span></h3>
+              </div>
+              <div className="flex flex-wrap gap-3 text-xs md:text-sm opacity-80">
+                <a href="https://github.com/Purujeet-git/Tax_tracking" target="_blank" rel="noreferrer" className="hover:underline">github.com/Purujeet-git/Tax_tracking</a>
+                <span>|</span>
+                <a href="https://traderos-zeta.vercel.app" target="_blank" rel="noreferrer" className="hover:underline">traderos-zeta.vercel.app</a>
               </div>
               <ul className="list-disc ml-5 mt-2 text-sm md:text-base flex flex-col gap-1">
-                <li>Developed an interactive DSA learning platform that transforms complex problem-solving concepts into structured quiz-based missions, enabling users to practice by topic and difficulty while tracking their progress toward interview readiness.</li>
-                <li>Analyzed and tested the user's ability to answer questions based on Data Structure and Algorithm.</li>
-                <li>Provided a way to test the users DSA skills in a quiz format and tests the user's ability to adapt to DSA Questions from Leetcode. It uses JavaScript for Logic, MongoDB for Database and NextAuth for authentication.</li>
+                <li>Built integrations for 12 crypto exchanges and normalized their trade data for capital gains calculation.</li>
+                <li>Implemented country-specific tax reports for India, the USA, the UK, Canada and Australia.</li>
+              </ul>
+            </div>
+
+            <div className="flex flex-col gap-1 mt-2">
+              <div className="flex flex-wrap justify-between items-end gap-2">
+                <h3 className="font-bold text-lg leading-tight">Ghost Voice <span className="font-normal text-sm opacity-80 block md:inline md:ml-2">| AI mediator for couples communication | Next.js, Vercel AI SDK, Pinecone</span></h3>
+              </div>
+              <div className="flex flex-wrap gap-3 text-xs md:text-sm opacity-80">
+                <a href="https://github.com/Purujeet-git/GhostTalker" target="_blank" rel="noreferrer" className="hover:underline">github.com/Purujeet-git/GhostTalker</a>
+                <span>|</span>
+                <a href="https://ghost-talker-delta.vercel.app" target="_blank" rel="noreferrer" className="hover:underline">ghost-talker-delta.vercel.app</a>
+              </div>
+              <ul className="list-disc ml-5 mt-2 text-sm md:text-base flex flex-col gap-1">
+                <li>Built a relationship support application that helps partners express their views and de-escalate conflicts.</li>
+                <li>Grounded AI responses with RAG over a Pinecone vector database and added Google and GitHub sign-in.</li>
               </ul>
             </div>
           </div>
@@ -102,13 +136,12 @@ export default function ResumePage() {
             <h2 className="text-2xl font-black uppercase tracking-tight border-b-2 border-black pb-1">Training</h2>
             <div className="flex flex-col gap-1 mt-2">
               <div className="flex flex-wrap justify-between items-end gap-2">
-                <h3 className="font-bold text-lg leading-tight">Data Science using Python <span className="font-normal text-sm opacity-80 block md:inline md:ml-2">| Lovely Professional University</span></h3>
-                <span className="text-sm font-medium whitespace-nowrap">Jun '26 - Jul '26</span>
+                <h3 className="font-bold text-lg leading-tight">AI Engineer Launchpad</h3>
+                <span className="text-sm font-medium whitespace-nowrap">Jun 2026 – Jul 2026</span>
               </div>
               <ul className="list-disc ml-5 mt-2 text-sm md:text-base flex flex-col gap-1">
-                <li>Understood the various methods and implementation of AI including new features which included LLM integration, RAG implementation, Lang Chain and Database Embedding.</li>
-                <li>Developed, trained, and evaluated various Machine Learning models, including Linear Regression, and developed an CSV summary implementation which tells users about the csv and answer to them without reading any line.</li>
-                <li>Employed feature engineering techniques to enhance model performance by 25% for predictive analysis and reduced hallucination by 20%.</li>
+                <li>Applied LLM integration, RAG, LangChain and database embeddings; built a tool that summarizes CSV files and answers questions about them.</li>
+                <li>Trained and evaluated machine learning models, using feature engineering to improve performance by 25% and reducing hallucination by 20%.</li>
               </ul>
             </div>
           </div>
@@ -119,28 +152,25 @@ export default function ResumePage() {
             <div className="flex flex-col gap-4 mt-2">
               <div className="flex flex-wrap justify-between items-start gap-2">
                 <div>
-                  <p className="font-bold text-lg">Bachelor of Technology (Computer Science and Engineering)</p>
-                  <p className="text-sm md:text-base opacity-80 mt-1">Lovely Professional University | Phagwara, Punjab | CGPA: 7.54</p>
+                  <p className="font-bold text-lg">Lovely Professional University, Phagwara, Punjab</p>
+                  <p className="text-sm md:text-base opacity-80 mt-1">B.Tech in Computer Science | CGPA: 7.5</p>
                 </div>
-                <span className="text-sm font-medium whitespace-nowrap">Aug '24 - Present</span>
+                <span className="text-sm font-medium whitespace-nowrap">Aug 2024 – Present</span>
               </div>
               <div className="flex flex-wrap justify-between items-start gap-2">
                 <div>
-                  <p className="font-bold text-lg">Intermediate</p>
-                  <p className="text-sm md:text-base opacity-80 mt-1">D.A.V Kapildev Public School | Ranchi, Jharkhand | Percentage: 71%</p>
+                  <p className="font-bold text-lg">D.A.V. Kapildev Public School, Ranchi, Jharkhand</p>
+                  <p className="text-sm md:text-base opacity-80 mt-1">Intermediate: 71% (2023 – 2024) | Matriculation: 91% (2021 – 2022)</p>
                 </div>
-                <span className="text-sm font-medium whitespace-nowrap">Mar '20 - May '21</span>
               </div>
             </div>
           </div>
 
-          {/* Certificates & Achievements */}
+          {/* Certifications */}
           <div className="flex flex-col gap-2">
-            <h2 className="text-2xl font-black uppercase tracking-tight border-b-2 border-black pb-1">Certificates & Achievements</h2>
+            <h2 className="text-2xl font-black uppercase tracking-tight border-b-2 border-black pb-1">Certifications</h2>
             <ul className="list-disc ml-5 mt-2 text-sm md:text-base flex flex-col gap-2">
-              <li><strong>AI Foundations Associate:</strong> Oracle Cloud Infrastructure (Apr '26)</li>
-              <li><strong>Data Structure and Algorithm:</strong> Cipher Schools (Dec '25)</li>
-              <li><strong>Achievement:</strong> Solved 100+ DSA questions combining GeeksforGeeks and Leetcode.</li>
+              <li>Oracle AI Foundations Associate | Apr 2026</li>
             </ul>
           </div>
 
